@@ -1,7 +1,7 @@
 import * as next_dist_server_web_types from 'next/dist/server/web/types';
 import { NextRequest, NextFetchEvent } from 'next/server';
-import { a as PathRule } from './paths-BGsq7M_F.js';
-export { P as PATHNAME_HEADER } from './paths-BGsq7M_F.js';
+import { PathRule } from './index.js';
+export { P as PATHNAME_HEADER } from './paths-BeOpdwt3.js';
 
 interface CarbonProxyOptions {
     /** Default `/sign-in`. Always public, with `/sign-out` and `/denied`. */
@@ -49,4 +49,5 @@ declare function carbonProxy(options?: CarbonProxyOptions): (request: NextReques
  */
 declare const CARBON_PROXY_MATCHER: string[];
 
-export { CARBON_PROXY_MATCHER, type CarbonProxyOptions, carbonProxy };
+export { CARBON_PROXY_MATCHER, carbonProxy };
+export type { CarbonProxyOptions };

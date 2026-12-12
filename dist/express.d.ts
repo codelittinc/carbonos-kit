@@ -1,5 +1,5 @@
 import { Request, RequestHandler, Response } from 'express';
-import { c as ClerkPerson, k as GatekeeperResult, i as GatekeeperMe, C as CarbonAccess, a as CarbonDenial, d as ClerkUserLike } from './identity-CwDjaTNN.js';
+import { ClerkPerson, GatekeeperResult, GatekeeperMe, CarbonAccess, CarbonDenial, ClerkUserLike } from './index.js';
 
 /**
  * The Express adapter: the same rules as the Next one, for an API or for the
@@ -60,4 +60,5 @@ declare function createCarbonExpress<TViewer = CarbonAccess>(config: CarbonExpre
     me: (req: Request) => Promise<GatekeeperResult<GatekeeperMe>>;
 };
 
-export { type CarbonExpressConfig, type ClerkExpressDeps, type ExpressAuthorizeContext, createCarbonExpress };
+export { createCarbonExpress };
+export type { CarbonExpressConfig, ClerkExpressDeps, ExpressAuthorizeContext };

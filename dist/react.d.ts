@@ -198,4 +198,5 @@ type CarbonChromeState = {
  */
 declare function useCarbonChrome(url?: string): CarbonChromeState;
 
-export { CarbonAccountMenu, type CarbonAccountMenuProps, CarbonAppLauncher, type CarbonAppLauncherProps, type CarbonChrome, type CarbonChromeState, type CarbonDenial, CarbonDenied, type CarbonDeniedProps, CarbonHeader, CarbonHeaderActions, type CarbonHeaderActionsProps, type CarbonHeaderProps, CarbonProviders, type CarbonProvidersProps, useCarbonChrome };
+export { CarbonAccountMenu, CarbonAppLauncher, CarbonDenied, CarbonHeader, CarbonHeaderActions, CarbonProviders, useCarbonChrome };
+export type { CarbonAccountMenuProps, CarbonAppLauncherProps, CarbonChrome, CarbonChromeState, CarbonDenial, CarbonDeniedProps, CarbonHeaderActionsProps, CarbonHeaderProps, CarbonProvidersProps };
