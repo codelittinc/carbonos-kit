@@ -1,6 +1,6 @@
 {
   "name": "@codelittinc/carbonos-kit",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "CarbonOS sign-in, session wall, access checks and shared app chrome (launcher, avatar, theme) for every Carbon app.",
   "type": "module",
   "license": "UNLICENSED",
@@ -9,7 +9,7 @@
     "type": "git",
     "url": "git+https://github.com/codelittinc/carbonos-kit.git"
   },
-  "packageManager": "pnpm@10.23.0",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=22"
   },
@@ -80,9 +80,9 @@
   "devDependencies": {
     "@clerk/express": "^2.1.109",
     "@clerk/nextjs": "^7.15.0",
-    "@codelittinc/carbon-design-system": "github:codelittinc/carbon-design-system#4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f",
+    "@codelittinc/carbon-design-system": "github:codelittinc/carbon-design-system#4312f21a99453ca61a777257cce448dd1c0f63f6",
     "@types/express": "^5.0.6",
-    "@types/node": "^22.20.8",
+    "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
     "express": "^5.3.0",
     "next": "16.5.1",
@@ -91,10 +91,5 @@
     "tsup": "^9.0.0",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
-  },
-  "pnpm": {
-    "onlyBuiltDependencies": [
-      "esbuild"
-    ]
   }
 }

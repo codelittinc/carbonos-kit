@@ -1,0 +1,17 @@
+# pnpm 11+ reads settings only from here, no longer from package.json's "pnpm" field.
+allowBuilds:
+  esbuild: true
+
+# pnpm 11+ refuses packages published less than a day ago (minimumReleaseAge).
+# These exact versions were already on main (0.1.1) before the switch to pnpm 12
+# and were under a day old when it was made. Exact versions only: anything newer
+# still waits out the cutoff. Safe to drop once they are older than a day.
+minimumReleaseAgeExclude:
+  - "@clerk/backend@3.39.0"
+  - "@clerk/express@2.1.109"
+  - "@clerk/mosaic@0.21.0"
+  - "@clerk/nextjs@7.15.0"
+  - "@clerk/react@6.22.1"
+  - "@clerk/shared@4.53.3"
+  - caniuse-lite@1.0.30001833
+  - lucide-react@1.91.0
