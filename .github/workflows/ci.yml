@@ -6,8 +6,9 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
-    # 26 is the runtime we build and ship on; 22 is the floor `engines` still
-    # promises to apps that have not moved yet, so the tests run there too.
+    # 26 is the runtime we build and ship on. 22 is the floor `engines` still
+    # promises to apps that have not moved yet, so that leg typechecks against
+    # Node 22's types and runs the tests and the committed dist on Node 22.
     strategy:
       matrix:
         node: [26, 22]
@@ -17,14 +18,29 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: ${{ matrix.node }}
+          check-latest: true
           cache: pnpm
       - name: Authenticate git for the private design-system dependency
         run: |
           git config --global url."https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/".insteadOf "git+ssh://git@github.com/"
           git config --global --add url."https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/".insteadOf "ssh://git@github.com/"
       - run: pnpm install --frozen-lockfile
+      # The repo's @types/node follows the build runtime (26); on the floor leg,
+      # typecheck against Node 22's API so nothing newer slips into src.
+      - name: Use Node 22 types on the floor leg
+        if: matrix.node == 22
+        run: pnpm add -D "@types/node@^22"
       - run: pnpm typecheck
       - run: pnpm test
+      # Load the committed entries Node can load on its own. The next* entries
+      # import next/* subpaths only Next's bundler resolves; the typecheck
+      # above covers them.
+      - name: Import the committed dist
+        if: matrix.node == 22
+        run: |
+          for entry in index express react; do
+            node -e "import('./dist/$entry.js').then(() => console.log('dist/$entry.js ok'))"
+          done
       # Apps install this package from git without building it, so the
       # committed dist must be exactly what the sources build to.
       - run: pnpm check:dist
