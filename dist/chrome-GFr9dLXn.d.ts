@@ -1,4 +1,4 @@
-import { f as GatekeeperApp, k as GatekeeperResult, i as GatekeeperMe } from './identity-CwDjaTNN.js';
+import { f as GatekeeperApp, k as GatekeeperResult, i as GatekeeperMe } from './identity-DRvjWVaR.js';
 
 /**
  * The header's app launcher, from the `apps` of the person's `/api/me` answer,
@@ -78,4 +78,5 @@ declare function chromeFrom(options: {
     gatekeeperUrl: string | null;
 }): CarbonChrome;
 
-export { CARBONOS_HEADING as C, EXTERNAL_HEADING as E, type LauncherApp as L, type CarbonChrome as a, type LauncherSection as b, chromeFrom as c, launcherSections as d, launcherHref as l };
+export { CARBONOS_HEADING as C, EXTERNAL_HEADING as E, chromeFrom as c, launcherSections as d, launcherHref as l };
+export type { LauncherApp as L, CarbonChrome as a, LauncherSection as b };

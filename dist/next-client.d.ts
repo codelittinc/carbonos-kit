@@ -54,4 +54,5 @@ interface CarbonSignOutProps {
  */
 declare function CarbonSignOut({ appName, configured, signInPath, signOutPath, beforeSignOut, supportHref, }: CarbonSignOutProps): ReactElement;
 
-export { CarbonAccountMenuProps, CarbonClientProviders, CarbonHeaderActionsProps, CarbonHeaderProps, CarbonSignIn, type CarbonSignInProps, CarbonSignOut, type CarbonSignOutProps, CarbonSsoCallback, NextCarbonAccountMenu, NextCarbonHeader, NextCarbonHeaderActions };
+export { CarbonAccountMenuProps, CarbonClientProviders, CarbonHeaderActionsProps, CarbonHeaderProps, CarbonSignIn, CarbonSignOut, CarbonSsoCallback, NextCarbonAccountMenu, NextCarbonHeader, NextCarbonHeaderActions };
+export type { CarbonSignInProps, CarbonSignOutProps };

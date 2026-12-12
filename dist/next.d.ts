@@ -1,5 +1,5 @@
-import { c as ClerkPerson, k as GatekeeperResult, i as GatekeeperMe, C as CarbonAccess, a as CarbonDenial } from './identity-CwDjaTNN.js';
-import { a as CarbonChrome } from './chrome-BnNFHp4O.js';
+import { ClerkPerson, GatekeeperResult, GatekeeperMe, CarbonAccess, CarbonDenial } from './index.js';
+import { CarbonChrome } from './index.js';
 import { ReactNode, ReactElement } from 'react';
 
 interface CarbonAppProps {
@@ -96,4 +96,5 @@ declare class CarbonAuthError extends Error {
  */
 declare function defineCarbonAuth<TViewer = CarbonAccess>(config: CarbonAuthConfig<TViewer>): CarbonAuth<TViewer>;
 
-export { type AuthorizeContext, CarbonApp, type CarbonAppProps, type CarbonAuth, type CarbonAuthConfig, CarbonAuthError, defineCarbonAuth };
+export { CarbonApp, CarbonAuthError, defineCarbonAuth };
+export type { AuthorizeContext, CarbonAppProps, CarbonAuth, CarbonAuthConfig };

@@ -1,6 +1,6 @@
 {
   "name": "@codelittinc/carbonos-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "CarbonOS sign-in, session wall, access checks and shared app chrome (launcher, avatar, theme) for every Carbon app.",
   "type": "module",
   "license": "UNLICENSED",
@@ -78,19 +78,19 @@
     }
   },
   "devDependencies": {
-    "@clerk/express": "^2.1.99",
-    "@clerk/nextjs": "^7.10.10",
-    "@codelittinc/carbon-design-system": "github:codelittinc/carbon-design-system#3ffe466a909035db4684be27bca17b44b7ed217b",
-    "@types/express": "^5.0.3",
-    "@types/node": "^22.20.1",
-    "@types/react": "^19.2.0",
-    "express": "^5.2.1",
-    "next": "16.4.6",
-    "react": "19.2.8",
-    "react-dom": "19.2.8",
-    "tsup": "^8.5.0",
-    "tsx": "^4.20.6",
-    "typescript": "^5.9.3"
+    "@clerk/express": "^2.1.109",
+    "@clerk/nextjs": "^7.15.0",
+    "@codelittinc/carbon-design-system": "github:codelittinc/carbon-design-system#4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.3",
+    "express": "^5.3.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tsup": "^9.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "pnpm": {
     "onlyBuiltDependencies": [

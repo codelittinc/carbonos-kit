@@ -25,4 +25,5 @@ declare function safeCallbackPath(raw: string | null | undefined, authPaths?: re
 /** `/sign-in?callbackUrl=<here>`, leaving the callback off for the home page. */
 declare function signInUrl(signInPath: string, callback: string | null | undefined): string;
 
-export { PATHNAME_HEADER as P, type PathRule as a, signInUrl as b, matchesPath as m, safeCallbackPath as s };
+export { PATHNAME_HEADER as P, signInUrl as b, matchesPath as m, safeCallbackPath as s };
+export type { PathRule as a };
