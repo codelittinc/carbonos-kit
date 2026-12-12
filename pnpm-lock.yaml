@@ -194,8 +194,8 @@ importers:
         specifier: ^7.15.0
         version: 7.15.0(next@16.5.1(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@codelittinc/carbon-design-system':
-        specifier: github:codelittinc/carbon-design-system#4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f
-        version: https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
+        specifier: github:codelittinc/carbon-design-system#4312f21a99453ca61a777257cce448dd1c0f63f6
+        version: https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4312f21a99453ca61a777257cce448dd1c0f63f6(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)
       '@types/express':
         specifier: ^5.0.6
         version: 5.0.6
@@ -273,9 +273,9 @@ packages:
       react-dom:
         optional: true
 
-  '@codelittinc/carbon-design-system@https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f':
-    resolution: {gitHosted: true, integrity: sha512-8+/ZHzhyI4O0FKy0jNLNrOUHPSzgRGNOXBvkj0gPVmPJwzlRpiZro5g34h9TMGy0IxrsFqsFE1eHa5+5Cyy6Pw==, tarball: https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f}
-    version: 2.3.3
+  '@codelittinc/carbon-design-system@https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4312f21a99453ca61a777257cce448dd1c0f63f6':
+    resolution: {gitHosted: true, integrity: sha512-wSYTOvxlN9LNk5nFG3Djb9849x+UhNj6j/ZMRVXVAXG/EVuyE7zlwwugQLBJ1ktTGRZnD11FXkQi69bHhXZxvQ==, tarball: https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4312f21a99453ca61a777257cce448dd1c0f63f6}
+    version: 2.3.4
     engines: {node: '>=22'}
     peerDependencies:
       react: '>=18'
@@ -2626,7 +2626,7 @@ snapshots:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
 
-  '@codelittinc/carbon-design-system@https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
+  '@codelittinc/carbon-design-system@https://codeload.github.com/codelittinc/carbon-design-system/tar.gz/4312f21a99453ca61a777257cce448dd1c0f63f6(@floating-ui/dom@1.8.0)(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-is@19.3.1)(react@19.3.1)(redux@5.0.1)':
     dependencies:
       '@radix-ui/react-alert-dialog': 1.2.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@radix-ui/react-checkbox': 1.4.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)

@@ -80,7 +80,7 @@
   "devDependencies": {
     "@clerk/express": "^2.1.109",
     "@clerk/nextjs": "^7.15.0",
-    "@codelittinc/carbon-design-system": "github:codelittinc/carbon-design-system#4e9b79e13ea28ae1c4eefda9c78ced5a60542e4f",
+    "@codelittinc/carbon-design-system": "github:codelittinc/carbon-design-system#4312f21a99453ca61a777257cce448dd1c0f63f6",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
