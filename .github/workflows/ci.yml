@@ -6,12 +6,17 @@ on:
 jobs:
   check:
     runs-on: ubuntu-latest
+    # 26 is the runtime we build and ship on; 22 is the floor `engines` still
+    # promises to apps that have not moved yet, so the tests run there too.
+    strategy:
+      matrix:
+        node: [26, 22]
     steps:
       - uses: actions/checkout@v7
       - uses: pnpm/action-setup@v6
       - uses: actions/setup-node@v7
         with:
-          node-version: 22
+          node-version: ${{ matrix.node }}
           cache: pnpm
       - name: Authenticate git for the private design-system dependency
         run: |
@@ -23,3 +28,4 @@ jobs:
       # Apps install this package from git without building it, so the
       # committed dist must be exactly what the sources build to.
       - run: pnpm check:dist
+        if: matrix.node == 26
